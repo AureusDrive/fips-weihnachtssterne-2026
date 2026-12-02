@@ -46,7 +46,7 @@ window.FipsV2 = (() => {
     line(c,[[bx-20,by+8],[bx-48,by+35+wave*12],[bx-66,by+4-wave*22]],'#fff2ce',8);
     line(c,[[bx+20,by+8],[bx+53,by+34-wave*15],reaching?[hx+14,hy+20]:[bx+68,by+wave*25]],'#fff2ce',8);
     skull(c,hx,hy,angle);
-    if(q>=12){star(c,290,70+wave*3,15);star(c,65,107-wave*3,9);}
+    if(q>=12){for(let j=0;j<4;j++){circle(c,35+j*95,275,12,'#53c3bc');line(c,[[23+j*95,264],[17+j*95,249+wave*6]],'#ffd365',4);line(c,[[47+j*95,264],[53+j*95,249-wave*6]],'#ffd365',4);}star(c,290,70+wave*3,15);star(c,65,107-wave*3,9);}
     c.textAlign='center';c.font='bold 20px Trebuchet MS';c.fillStyle='#fff2ce';c.fillText(t<4?'Alles im Takt.':t<6?'Bis auf den Kopf.':t<10?'Moment. Den brauch ich.':t<12?'Passt. Ungefähr.':'Sieht nach vorne aus. Irgendwie.',180,320);
     return phase;
   }

@@ -1,19 +1,21 @@
 # Herkunft und Lizenzen
 
-Fips und die 24 verlorenen Weihnachtssterne ist ein unabhängiger, kostenloser Adventskalender. Texte, Figuren, SVG-Zeichnungen, Spiele und die kurze Rentiermelodie sind eigens für dieses Projekt entstanden. Keine fremden Spielfiguren, Fotos oder Musikaufnahmen wurden übernommen.
+Fips ist ein unabhängiger, kostenloser Adventskalender. Texte, Canvas-/SVG-Figuren, Spiele und synthetische Soundeffekte wurden für dieses Projekt erstellt. Keine fremden Spielgrafiken oder Musikaufnahmen.
 
-## Stimme
+## Synthetische Stimme
 
-Die statischen MP3-Dateien wurden offline mit der vorhandenen deutschen Formantsynthese **eSpeak NG 1.50**, Stimme `de+m3`, erzeugt. Keine Stimme einer realen Person wurde geklont. Es handelt sich nicht um eine menschlich eingesprochene oder neuronale Stimme. Einheitliche Einstellungen: 148 Wörter pro Minute, Pitch 62, Range 45; Ausgabe als Mono-MP3 bei 24 kHz und 64 kbit/s, Lautheitsnormalisierung mit FFmpeg.
+Die 25 statischen MP3-Clips wurden offline mit **Thorsten-Voice/Kokoro**, Modellrevision `734e593d320a3d876bede7020f773dfd481a0cc7`, Stimme `thorsten`, erzeugt. Es sind keine menschlichen Einsprechaufnahmen für Fips. Thorsten unterstützt oder empfiehlt dieses Projekt nicht dadurch. Das vom Sprecher veröffentlichte Voicepack wurde verwendet; keine eigene Fremdpersonen-Klonreferenz.
 
-eSpeak NG ist freie Software unter GNU GPL v3 oder später. Sie wird hier nicht mitgeliefert. GPL v3 §2 regelt, dass Programmausgaben nur dann der GPL unterliegen, wenn deren Inhalt selbst ein davon erfasstes Werk ist. Hier werden eigene Texte mit einer Formantstimme synthetisiert, keine fremden Aufnahmen oder Programmbestandteile veröffentlicht. Es bestehen keine zusätzlichen Voice-Model- oder Speaker-Lizenzbedingungen. Die Audioausgaben dürfen öffentlich mit den eigenen Texten bereitgestellt werden.
+Modell: Apache-2.0. Thorsten-Datensatz laut Modellautor CC0/public domain. Kokoro und Misaki: Apache-2.0. eSpeak NG dient nur der deutschen Phonemisierung; die hörbare Wellenform erzeugt das neuronale Kokoro-Modell, nicht eSpeak. Modelle und Synthesesoftware werden nicht mitgeliefert.
 
-Quellen: [eSpeak-Lizenz](https://espeak.sourceforge.net/license.html), [eSpeak NG](https://github.com/espeak-ng/espeak-ng), [GNU GPL v3 §2](https://www.gnu.org/licenses/gpl-3.0.html#section2). FFmpeg ist nur ein lokales Produktionswerkzeug, keine Laufzeitabhängigkeit.
+Quelle: [revisionsexakte Modellkarte und Lizenzen](https://huggingface.co/Thorsten-Voice/Kokoro/blob/734e593d320a3d876bede7020f773dfd481a0cc7/README.md), [Thorsten Voice](https://www.thorsten-voice.de/), [Kokoro](https://github.com/hexgrad/kokoro), [Misaki](https://github.com/hexgrad/misaki).
+
+Mastering mit FFmpeg: Mono 44.1 kHz, MP3 128 kbit/s, gemessene Zweipass-Lautheitsnormalisierung. Signalprüfung auf Dauer, Stille, Clipping und True Peak ist keine subjektive Hörbewertung.
 
 ## Optionales Konsolenspiel
 
-Need for Speed Heat ist eine Marke bzw. ein Spiel von Electronic Arts. Die optionalen Spielideen sind unabhängig davon; es gibt keine Verbindung oder Empfehlung des Rechteinhabers. Keine Spielgrafiken, Sounds oder anderen Spielassets werden verwendet. Sämtliche Aufgaben haben eine eigenständige Handy-Alternative. Erwachsene entscheiden über Eignung und begleiten ein vorhandenes Konsolenspiel.
+Need for Speed Heat ist ein Spiel/eine Marke von Electronic Arts. Unabhängige optionale Spielideen, keine Verbindung zum Rechteinhaber; keine Spielassets übernommen. Erwachsene entscheiden über Eignung. Eine Handy-Alternative ist enthalten.
 
 ## Datenschutz
 
-Die Anwendung selbst verwendet keine Tracker, Cookies, externen Schriftarten, CDNs oder Analysebibliotheken. Spielstand und Tonwahl werden ausschliesslich im Browser gespeichert, die Vorschau getrennt. GitHub Pages ist der Webhost und kann technische Zugriffsdaten verarbeiten. Keine personenbezogenen Eingaben sind erforderlich. Vorschau-Notizen werden nicht hochgeladen.
+Keine Tracker, Cookies, externen Schriftarten, CDNs oder Analysebibliotheken. Spielstand und Tonwahl bleiben im Browser; Vorschau getrennt. GitHub Pages kann technische Zugriffsdaten verarbeiten. Keine personenbezogenen Eingaben erforderlich. Vorschau-Notizen werden nicht hochgeladen.
