@@ -2,15 +2,15 @@
 window.FIPS_VOICE_READY = true;
 const V2_CONTENT = {
   1:{title:'Der grosse Glitzerpups',type:'glitter',duration:'20 Sekunden',desc:'Glitzerexplosion und bewegte Sterne zum Fangen.',story:'Der rote Knopf? Den habe ich extra nicht beschriftet. Drück mal. Was soll schon glitzern?'},
-  2:{title:'Turbo mit Nebenwirkung',type:'machine',duration:'20 Sekunden oder länger',desc:'Glitzer, Blasen und Rückwärts-Turbo verändern die Maschine sichtbar.',story:'Drei Turbos. Null Bedienungsanleitungen. Genau mein Fachgebiet.'},
-  3:{title:'Kopf aus. Tanz an.',type:'cartoon',duration:'16 Sekunden',desc:'Klapper tanzt, verliert seinen Kopf und setzt ihn verkehrt herum auf.',story:'Klapper hat den Rhythmus im Blut. Also. Hätte er Blut. Film ab!'},
+  2:{title:'Turbo mit Nebenwirkung',type:'machine',duration:'20 Sekunden oder länger',desc:'Glitzer, Blasen und Rückwärts-Turbo verändern die Maschine sichtbar.',story:'Fünf Guetzli zur Glocke. Spring über die Kisten. Rückwärts geht auch, aber die Guetzli schauen dann komisch.'},
+  3:{title:'Kopf aus. Tanz an.',type:'cartoon',duration:'16 Sekunden',desc:'Klapper tanzt, verliert seinen Kopf und setzt ihn verkehrt herum auf.',story:'Klapper tanzt. Sein Kopf fällt ab. Er setzt ihn falsch herum auf und tanzt weiter.'},
   4:{title:'Schneekurve: Vollgas!',type:'race',duration:'20–30 Sekunden',desc:'Kurze Spur-Rallye mit Turbo-Sternen, Hindernissen und Bestzeit.',story:'Motor an. Mütze fest. Mal sehen, wie schnell du durch die Schneekurve kommst.',extra:'Konsole statt Handy? Im vorhandenen Need for Speed Heat mit einem Erwachsenen ein kurzes geeignetes Rennen wählen. Eine Runde fahren, Zielzeit notieren, danach Fahrer wechseln und die eigene Zeit schlagen. Die Handy-Rallye ist die Alternative ohne Konsole.'},
   6:{title:'Mandarinen-Grand-Prix',type:'mandarin',duration:'20 Sekunden',desc:'Samichlaus und Schmutzli werfen Mandarinen in die Fangrunde.',story:'Samichlaus gibt Gas. Schmutzli fängt Mandarinen. Das nennt man wohl Fruchtsport.'},
-  7:{title:'Päckli-Panik',type:'catch',duration:'20 Sekunden',desc:'Touch-Fangspiel mit echter Kollision, Turbo und Bestmarke.',story:'Meine Geschenkeschleuder hat Schluckauf. Fang die Päckli. Bevor sie sich selber auspacken.'},
-  11:{title:'Nachtexpress: Bestzeit!',type:'race',duration:'20–35 Sekunden',desc:'Längere Nachtstrecke mit verändertem Hindernismuster und eigener Bestzeit.',story:'Neue Strecke, neue Bestzeit. Die Kurven hat jemand extra krumm gebaut.',extra:'Need for Speed Heat schon vorhanden? Mit einem Erwachsenen eine andere kurze geeignete Strecke als an Tag 4 wählen. Erst eine Zielzeit setzen, dann ein zweiter Versuch: weniger Kollisionen, bessere Linie. Oder gleich hier den Nachtexpress fahren.'},
+  7:{title:'Päckli-Panik',type:'catch',duration:'20 Sekunden',desc:'Touch-Fangspiel mit echter Kollision, Turbo und Bestmarke.',story:'Ab auf den Schlitten! Bäume meiden, Rampen nehmen. Der Schnee bremst besser als meine Füsse.'},
+  11:{title:'Nachtexpress: Bestzeit!',type:'race',duration:'20–35 Sekunden',desc:'Längere Nachtstrecke mit verändertem Hindernismuster und eigener Bestzeit.',story:'Rampen, Lücken, wandernde Schranken. Jetzt zählt der richtige Sprung.',extra:'Need for Speed Heat schon vorhanden? Mit einem Erwachsenen eine andere kurze geeignete Strecke als an Tag 4 wählen. Erst eine Zielzeit setzen, dann ein zweiter Versuch: weniger Kollisionen, bessere Linie. Oder gleich hier den Nachtexpress fahren.'},
   17:{title:'Mützen-Abwurf',type:'target',duration:'20 Sekunden',desc:'Bewegte Schneemänner treffen. Mützentreffer zählen doppelt.',story:'Schneebälle bereit? Triff die Ziele. Meine Mütze ist kein Ziel. Meistens.'},
-  18:{title:'Sternen-Rallye',type:'race',duration:'20–35 Sekunden',desc:'Sterne geben Tempo, Schneehaufen kosten Zeit. Eigene Bestzeit schlagen.',story:'Sterne schnappen, Schnee ausweichen. Rudi hat die Bremse gefunden. Jetzt sucht er noch das Pedal.'},
-  21:{title:'Nicht. Jetzt. JETZT!',type:'reaction',duration:'5 Reaktionen',desc:'Auf Grün reagieren; echte Reaktionszeit, Fehlstarts und Bestmarke.',story:'Warte auf das Signal. Dann drück. Nicht vorher. Die Maschine ist schon nervös genug.'}
+  18:{title:'Sternen-Rallye',type:'race',duration:'20–35 Sekunden',desc:'Sterne geben Tempo, Schneehaufen kosten Zeit. Eigene Bestzeit schlagen.',story:'Sechs Tore treffen. In der Kurve driften. Geradeaus kann jeder Schneeball.'},
+  21:{title:'Nicht. Jetzt. JETZT!',type:'reaction',duration:'5 Reaktionen',desc:'Auf Grün reagieren; echte Reaktionszeit, Fehlstarts und Bestmarke.',story:'Bei Grün drücken. Bei Blau warten. Die Maschine versucht dich reinzulegen.'}
 };
 for(const [day,data] of Object.entries(V2_CONTENT))Object.assign(DAYS[day-1],{extra:''},data);
 
@@ -19,7 +19,7 @@ const MORE_CONTENT = {
     "title": "Drei Spuren zum Schatz",
     "type": "Schatzsuche",
     "duration": "1–3 Minuten",
-    "story": "Drei Hinweise, ein Stern. Ich würde beim ersten Hinweis anfangen. Aber ich bin auch rückwärts in die Werkstatt gekommen.",
+    "story": "Sechs Teile, ein Schatz. Jeder Fund zeigt dir den nächsten Hinweis.",
     "desc": "Drei Spuren zum Schatz",
     "extra": ""
   },
@@ -27,7 +27,7 @@ const MORE_CONTENT = {
     "title": "Würflis Gegen-Erfindung",
     "type": "Cartoon",
     "duration": "16 Sekunden",
-    "story": "Würfli hat etwas erfunden. Es macht genau das Gegenteil. Also funktioniert es schon mal.",
+    "story": "Würfli bestellt ein Guetzli. Die Maschine macht ein riesiges. Jetzt rennt das Guetzli hinter ihm her.",
     "desc": "Würflis Gegen-Erfindung",
     "extra": ""
   },
@@ -35,7 +35,7 @@ const MORE_CONTENT = {
     "title": "Umhang ohne Anleitung",
     "type": "Superkräfte",
     "duration": "1–3 Minuten",
-    "story": "Such dir eine Superkraft aus. Der Umhang ist gewaschen. Die Gebrauchsanweisung leider auch.",
+    "story": "Fels, Loch, Eisregen. Wähle die passende Kraft und schaff den Parcours.",
     "desc": "Umhang ohne Anleitung",
     "extra": ""
   },
@@ -43,7 +43,7 @@ const MORE_CONTENT = {
     "title": "Aufgeräumt. Falsch herum.",
     "type": "search",
     "duration": "1–3 Minuten",
-    "story": "Ich habe aufgeräumt. Alles liegt jetzt am anderen falschen Ort. Findest du die drei Sachen?",
+    "story": "Die Blöcke stehen im Weg. Schieb sie zur Seite und bring den goldenen Block zum Stern.",
     "desc": "Aufgeräumt. Falsch herum.",
     "extra": ""
   },
@@ -51,7 +51,7 @@ const MORE_CONTENT = {
     "title": "Maschine ohne Zweck",
     "type": "Maschinenbau",
     "duration": "1–3 Minuten",
-    "story": "Bau eine Maschine. Wofür? Das finden wir raus, wenn sie läuft.",
+    "story": "Motor, Förderband, Sternform. Bau die Maschine richtig. Sonst klebt der Teig an der Decke.",
     "desc": "Maschine ohne Zweck",
     "extra": ""
   },
@@ -67,7 +67,7 @@ const MORE_CONTENT = {
     "title": "Dreifach verriegelt",
     "type": "Escape",
     "duration": "1–3 Minuten",
-    "story": "Drei Schlösser. Drei Rätsel. Ich habe den Schlüssel nicht verloren. Nur sehr gründlich weggelegt.",
+    "story": "Die Uhr verrät den Code. In der Schublade liegt der Schlüssel zum Portal.",
     "desc": "Dreifach verriegelt",
     "extra": ""
   },
@@ -91,7 +91,7 @@ const MORE_CONTENT = {
     "title": "Hoch hinaus. Dann runter.",
     "type": "Bauen & Umwerfen",
     "duration": "1–3 Minuten",
-    "story": "Würfli will hoch hinaus. Stapeln, umbauen, umwerfen. Die Schwerkraft hilft kostenlos mit.",
+    "story": "Stopp den Stein genau über dem Turm. Der Überhang fällt ab. Und irgendwann der ganze Turm.",
     "desc": "Hoch hinaus. Dann runter.",
     "extra": ""
   },
@@ -129,3 +129,5 @@ const MORE_CONTENT = {
   }
 };
 for(const [day,data] of Object.entries(MORE_CONTENT))Object.assign(DAYS[day-1],data);
+const IMPROVEMENTS={"2": {"title": "Guetzli-Express", "duration": "Eine Lieferung", "desc": "Geschwindigkeit, Sprung und Rückwärtsfahrt; fünf Guetzli, echte Kollisionen."}, "5": {"title": "Sechs Spuren zum Schatz", "desc": "Sechs verknüpfte Funde bauen die Schatzmaschine."}, "7": {"title": "Schlitten-Schuss", "type": "sled", "duration": "Eine Abfahrt", "desc": "Schlitten mit Trägheit, Kurven, Bäumen und Rampen."}, "8": {"title": "Das Riesen-Guetzli", "desc": "Ein riesiges Guetzli jagt Würfli. Dann beisst Würfli zurück."}, "9": {"title": "Drei Kräfte. Ein Weg.", "desc": "Passende Kräfte überwinden Fels, Loch und Eisregen."}, "10": {"title": "Sternen-Ausfahrt", "type": "sliding", "desc": "Drei Schiebeblock-Puzzles mit Rückgängig und Neustart."}, "11": {"title": "Rampen-Nacht", "duration": "Eine Stunt-Runde", "desc": "Rampen, Lücken und bewegliche Schranken."}, "12": {"title": "Guetzli-Fabrik", "desc": "Reihenfolge der Bauteile entscheidet über Guetzli oder Teigunfall."}, "14": {"title": "Die Schlüsselkammer", "desc": "Uhrcode, Schublade, Inventarschlüssel und Portal sind verknüpft."}, "15": {"duration": "Drei kurze Level", "desc": "Drei unterschiedliche Sternenbahnen, je 15 Sekunden."}, "18": {"title": "Drift-Runde", "desc": "Trägheitslenkung, Drift-Taste und sechs Pflichttore für den Pokal."}, "19": {"title": "Würflis Balance-Turm", "desc": "Bewegte Steine exakt stapeln. Überhang schneidet den Turm schmaler."}, "21": {"title": "Grün los. Blau stopp.", "duration": "8 Signale", "desc": "Go/No-go: Grün tippen, Blau ignorieren. Fehler zählen zur Bestzeit."}, "22": {"desc": "Sechs Kartenpaare mit Versuchszähler und dauerhaftem persönlichem Rekord."}, "23": {"desc": "Drei gestaltete Labyrinthe mit Rückweg, Neustart und Schritt-Rekord."}};
+for(const [day,data] of Object.entries(IMPROVEMENTS))Object.assign(DAYS[day-1],data);
