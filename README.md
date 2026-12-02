@@ -6,6 +6,12 @@ Die Türen öffnen nach dem Datum in Europa/Zürich. Nach Weihnachten bleiben si
 
 Jede Tür hat einen Kalenderstern zum freiwilligen Mitnehmen, unabhängig vom Spielergebnis. Bisherige Sterne und geöffnete Türen bleiben erhalten. Spielpunkte landen getrennt im Punkteglas; abgeschlossene Runden und persönliche Rekorde werden lokal gespeichert. Die überarbeitete V2 enthält Lieferung mit Sprung/Rückwärtsgang, Slalom, Schlitten mit Trägheit, Stuntrennen, Drift-Tore, drei Schiebepuzzles, drei Labyrinthe, Kräfteparcours, Balance-Turm, Maschinenbau, Memory und vier gemeinsame Weihnachtsrunden. Die 25 offline erzeugten Thorsten/Kokoro-Clips starten manuell. Die Texte bleiben lesbar; Soundeffekte und Sprache teilen einen Audio-Besitzer. Keine Modelle oder Produktionsumgebungen werden ausgeliefert. [Herkunft und Lizenzen](CREDITS.md).
 
+## Türchen bearbeiten und erkennen
+
+`?edit=1` öffnet die separate Textwerkstatt: Titel, Vorlesetext, Beschreibung, Dauer und Extras ändern, lokal prüfen, als JSON exportieren und im Chat zur Veröffentlichung senden. Entwürfe verändern den Familienlink nicht. [Kurzanleitung und Veröffentlichung](EDITING.md).
+
+Türzustände sind mit Form, Symbol und Text erkennbar: geschlossene Tür mit Schloss und Öffnungsdatum; geschlossene, freigegebene Tür «Jetzt öffnen»; offene Tür «Schon geöffnet»; goldener Stern «Stern gesammelt». Der heutige Tag ist zusätzlich markiert. Die Vorschau nennt die aufgehobene Datumssperre ausdrücklich.
+
 ## Lokal öffnen
 
 Den Ordner mit einem beliebigen statischen Webserver bereitstellen, beispielsweise `python3 -m http.server 8000`, und `http://localhost:8000/` öffnen. Kein Build nötig.
