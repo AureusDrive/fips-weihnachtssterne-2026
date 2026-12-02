@@ -1,0 +1,15 @@
+/* Turn on only after the approved Thorsten MP3 batch has been integrated and checked. */
+window.FIPS_VOICE_READY = false;
+const V2_CONTENT = {
+  1:{title:'Der grosse Glitzerpups',type:'glitter',duration:'20 Sekunden',desc:'Glitzerexplosion und bewegte Sterne zum Fangen.',story:'Der rote Knopf? Den habe ich extra nicht beschriftet. Drück mal. Was soll schon glitzern?'},
+  2:{title:'Turbo mit Nebenwirkung',type:'machine',duration:'20 Sekunden oder länger',desc:'Glitzer, Blasen und Rückwärts-Turbo verändern die Maschine sichtbar.',story:'Drei Turbos. Null Bedienungsanleitungen. Genau mein Fachgebiet.'},
+  3:{title:'Kopf aus. Tanz an.',type:'cartoon',duration:'16 Sekunden',desc:'Klapper tanzt, verliert seinen Kopf und setzt ihn verkehrt herum auf.',story:'Klapper hat den Rhythmus im Blut. Also. Hätte er Blut. Film ab!'},
+  4:{title:'Schneekurve: Vollgas!',type:'race',duration:'20–30 Sekunden',desc:'Kurze Spur-Rallye mit Turbo-Sternen, Hindernissen und Bestzeit.',story:'Motor an. Mütze fest. Mal sehen, wie schnell du durch die Schneekurve kommst.',extra:'Konsole statt Handy? Im vorhandenen Need for Speed Heat mit einem Erwachsenen ein kurzes geeignetes Rennen wählen. Eine Runde fahren, Zielzeit notieren, danach Fahrer wechseln und die eigene Zeit schlagen. Die Handy-Rallye ist die Alternative ohne Konsole.'},
+  6:{title:'Mandarinen-Grand-Prix',type:'mandarin',duration:'20 Sekunden',desc:'Samichlaus und Schmutzli werfen Mandarinen in die Fangrunde.',story:'Samichlaus gibt Gas. Schmutzli fängt Mandarinen. Das nennt man wohl Fruchtsport.'},
+  7:{title:'Päckli-Panik',type:'catch',duration:'20 Sekunden',desc:'Touch-Fangspiel mit echter Kollision, Turbo und Bestmarke.',story:'Meine Geschenkeschleuder hat Schluckauf. Fang die Päckli. Bevor sie sich selber auspacken.'},
+  11:{title:'Nachtexpress: Bestzeit!',type:'race',duration:'20–35 Sekunden',desc:'Längere Nachtstrecke mit verändertem Hindernismuster und eigener Bestzeit.',story:'Neue Strecke, neue Bestzeit. Die Kurven hat jemand extra krumm gebaut.',extra:'Need for Speed Heat schon vorhanden? Mit einem Erwachsenen eine andere kurze geeignete Strecke als an Tag 4 wählen. Erst eine Zielzeit setzen, dann ein zweiter Versuch: weniger Kollisionen, bessere Linie. Oder gleich hier den Nachtexpress fahren.'},
+  17:{title:'Mützen-Abwurf',type:'target',duration:'20 Sekunden',desc:'Bewegte Schneemänner treffen. Mützentreffer zählen doppelt.',story:'Schneebälle bereit? Triff die Ziele. Meine Mütze ist kein Ziel. Meistens.'},
+  18:{title:'Sternen-Rallye',type:'race',duration:'20–35 Sekunden',desc:'Sterne geben Tempo, Schneehaufen kosten Zeit. Eigene Bestzeit schlagen.',story:'Sterne schnappen, Schnee ausweichen. Rudi hat die Bremse gefunden. Jetzt sucht er noch das Pedal.'},
+  21:{title:'Nicht. Jetzt. JETZT!',type:'reaction',duration:'5 Reaktionen',desc:'Auf Grün reagieren; echte Reaktionszeit, Fehlstarts und Bestmarke.',story:'Warte auf das Signal. Dann drück. Nicht vorher. Die Maschine ist schon nervös genug.'}
+};
+for(const [day,data] of Object.entries(V2_CONTENT))Object.assign(DAYS[day-1],{extra:''},data);
