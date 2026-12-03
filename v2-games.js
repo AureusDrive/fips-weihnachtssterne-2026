@@ -2,6 +2,7 @@
 window.FipsGames = (() => {
   const modes={1:'glitter',2:'machine',4:'race',6:'mandarin',7:'catch',11:'race',17:'target',18:'race',21:'reaction'};
   function mount(host,day){
+    if(day===4)return FipsDay4.mount(host);
     const kind=modes[day];if(!kind)return false;
     const {circle,line,star,stage,soundTrack,clamp,reduced}=FipsV2;
     const racing=kind==='race',catching=['catch','mandarin'].includes(kind),aiming=['glitter','target'].includes(kind);
