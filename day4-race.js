@@ -26,7 +26,7 @@ window.FipsDay4 = {mount(host){
   }
   function pause(){running=false;cancelAnimationFrame(raf);stopSound();record();pauseButton.textContent='Weiter';draw();}
   function finish(){ended=true;pause();pauseButton.disabled=true;out.textContent=`Runde vorbei: ${Math.floor(distance)} Meter und ${stars} Sterne. Noch eine Fahrt?`;}
-  function addRow(){const k=serial++,r=[1,0,2,1,2,0][k%6];objects.push({x:lanes[r],y:-25,kind:k%3===0?'ramp':'snow'});objects.push({x:lanes[(r+1)%3],y:-25,kind:'star'});}
+  function addRow(){const k=serial++,r=Math.floor(Math.random()*3),starLane=(r+1+Math.floor(Math.random()*2))%3;objects.push({x:lanes[r],y:-25,kind:k%3===0?'ramp':'snow'});objects.push({x:lanes[starLane],y:-25,kind:'star'});}
   function tick(now){if(!running||disposed)return;const dt=Math.min(.05,Math.max(0,(now-last)/1000));last=now;time+=dt;
     // Asymptotic 135→285 px/s, twice the previous acceleration: half increase after 35 s. Never reverses.
     // Rows >=1.15 s apart: >=1.03 s visibility even at the technical speed bound.
